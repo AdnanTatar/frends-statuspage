@@ -1,0 +1,28 @@
+- name: "swb-sl-test-healthcheck"
+  host: "mule-worker-tst-swb-sl-test.ir-e1.cloudhub.io"
+  port: "8092"
+  basePath: ""
+  path: "/health"
+  tag: "B" 
+  statuspage:
+    groupId: "8hy1dnhmbr77"
+    componentId: "tq8tfr5zx41p" 
+    incident:  
+      create: true
+      key: "swb-sl-test-incident"
+ 
+- name: "example-healthcheck"
+  host: "en.wikipedia.org"
+  port: "443"
+  basePath: "wiki"
+  path: "Healthcheck"  
+  url: https://en.wikipedia.org:443/wiki/Healthcheck
+  responseTimeout: "10000"
+  public: true
+  tag: "A"
+  statuspage:
+    groupId: "************"
+    componentId: "************"
+    incident:
+      create: true
+      key: "swb-sl-easymatch-incident"
